@@ -1,5 +1,5 @@
 ---
-title: Accelerating Seismic Response Distribution Estimation With Scalable Mixture Density Network Stochastic Surrogate Models
+title: Accelerating seismic response distribution estimation with scalable mixture density network stochastic surrogate models
 description: Mixture density networks estimate distributions of seismic structural responses from non-replicated simulations and high-dimensional ground-motion inputs.
 permalink: /publications/seismic-response-mdn/
 authors: [Han Peng, Alexandros A. Taflanidis, Jize Zhang]
@@ -11,6 +11,7 @@ issue: 3
 first_page: 721
 last_page: 742
 doi: 10.1002/eqe.70112
+code: https://github.com/zhang64-llnl/mdn-stochastic-surrogate
 bibkey: peng2026seismic
 featured: true
 topics: [stochastic-surrogate-modeling, reliability-analysis, uncertainty-quantification]

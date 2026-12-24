@@ -1,9 +1,9 @@
 <h2 id="cite">Citation</h2>
 <p>
-  {{ page.authors | join: ', ' }} ({{ page.year }}). {{ page.title }}. <cite>{{ page.journal }}</cite>, {{ page.volume -}}
-  {%- if page.issue %}({{ page.issue }}){% endif -%}
+  {{ page.authors | join: ', ' }} ({{ page.year }}). {{ page.title }}. <cite>{{ page.journal }}</cite>
+  {%- if page.volume %}, {{ page.volume }}{% if page.issue %}({{ page.issue }}){% endif %}{% endif -%}
   {%- if page.article_number %}, {{ page.article_number }}{% elsif page.first_page %}, {{ page.first_page }}–{{ page.last_page }}{% endif %}.
-  <a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>
+  {%- if page.doi %} <a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>{% elsif page.arxiv %} <a href="https://arxiv.org/abs/{{ page.arxiv }}">https://arxiv.org/abs/{{ page.arxiv }}</a>{% endif %}
 </p>
 <details>
   <summary>BibTeX</summary>

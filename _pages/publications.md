@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Selected peer-reviewed publications by Han Peng.
 nav: true
 nav_order: 2

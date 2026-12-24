@@ -17,8 +17,8 @@ How can a limited simulation budget tell us about the range of possible outcomes
 {% assign related = papers | where_exp: 'paper', 'paper.topics contains topic.id' -%}
 {% if related.size > 0 -%}
 <ul>
-{% for paper in related limit: 2 -%}
-<li><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></li>
+{% for paper in related -%}
+<li><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a> ({{ paper.year }})</li>
 {% endfor -%}
 </ul>
 {% endif -%}

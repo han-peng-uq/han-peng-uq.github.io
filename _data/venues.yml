@@ -1,9 +1,19 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"Structural Safety":
+  url: https://www.sciencedirect.com/journal/structural-safety
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"RESS":
+  url: https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety
+  color: "#00369f"
 
-"Vision":
-  color: "#009f36"
+"EESD":
+  url: https://onlinelibrary.wiley.com/journal/10969845
+  color: "#00369f"
+
+"SCS":
+  url: https://www.sciencedirect.com/journal/sustainable-cities-and-society
+  color: "#00369f"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
