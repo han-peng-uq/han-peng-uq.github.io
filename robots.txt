@@ -1,0 +1,11 @@
+---
+permalink: /robots.txt
+sitemap: false
+---
+User-agent: *
+{% if site.academic_indexing -%}
+Allow: /
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+{% else -%}
+Disallow: /
+{% endif -%}

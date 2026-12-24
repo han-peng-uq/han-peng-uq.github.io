@@ -1,0 +1,40 @@
+{% assign p = include.paper -%}
+@article{
+{{- p.bibkey }}, title = {
+{{- p.title -}}
+}, author = {
+{{- p.authors | join: ' and ' -}}
+}, journal = {
+{{- p.journal -}}
+}, year = {
+{{- p.year -}}
+}, volume = {
+{{- p.volume -}}
+},
+{% if p.issue -%}
+  number = {
+  {{- p.issue -}}
+  },
+{% endif -%}
+{% if p.first_page -%}
+  pages = {
+  {{- p.first_page -}}
+  --
+  {{- p.last_page -}}
+  },
+{% elsif p.article_number -%}
+  eid = {
+  {{- p.article_number -}}
+  },
+{% endif -%}
+{% if include.for_scholar -%}
+  website = {
+  {{- p.url | relative_url -}}
+  }, bibtex_show = {true},
+  {% if p.featured -%}
+    selected = {true},
+  {% endif -%}
+{% endif -%}
+doi = {
+{{- p.doi -}}
+} }

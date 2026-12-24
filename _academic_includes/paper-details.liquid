@@ -1,0 +1,37 @@
+<h2 id="cite">Citation</h2>
+<p>
+  {{ page.authors | join: ', ' }} ({{ page.year }}). {{ page.title }}. <cite>{{ page.journal }}</cite>, {{ page.volume -}}
+  {%- if page.issue %}({{ page.issue }}){% endif -%}
+  {%- if page.article_number %}, {{ page.article_number }}{% elsif page.first_page %}, {{ page.first_page }}–{{ page.last_page }}{% endif %}.
+  <a href="https://doi.org/{{ page.doi }}">https://doi.org/{{ page.doi }}</a>
+</p>
+<details>
+  <summary>BibTeX</summary>
+  {% capture bibtex %}{% include paper-bibtex.liquid paper=page %}{% endcapture %}
+  <pre><code>{{ bibtex | strip | escape }}</code></pre>
+</details>
+
+{% if page.pdf or page.resources %}
+  <h2 id="resources">Resources</h2>
+  <ul>
+    {% if page.pdf %}
+      <li><a href="{{ page.pdf | relative_url }}">Full text (PDF)</a></li>
+    {% endif %}
+    {% for resource in page.resources %}
+      <li>
+        <a href="{{ resource.url }}">{{ resource.label }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
+
+<h2 id="topics">Research topics</h2>
+<ul>
+  {% for topic in site.data.research %}
+    {% if page.topics contains topic.id %}
+      <li>
+        <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">{{ topic.title }}</a>
+      </li>
+    {% endif %}
+  {% endfor %}
+</ul>

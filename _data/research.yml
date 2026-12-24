@@ -1,0 +1,16 @@
+- id: stochastic-surrogate-modeling
+  title: Stochastic surrogate modeling
+  question: How can a fast model reproduce the range of outcomes from an expensive simulator?
+  summary: Stochastic simulators can return different outputs at the same input. A stochastic surrogate learns the conditional response distribution, including changes in spread, shape, and tail behavior across inputs.
+- id: active-learning
+  title: Active learning
+  question: Where should the next expensive simulation be run?
+  summary: Sequential experimental design uses the current model to decide which new inputs or replications are most informative. The best choice depends on the quantity of interest, such as a failure probability or a response quantile.
+- id: reliability-analysis
+  title: Reliability analysis
+  question: How often does an engineering system exceed a critical threshold?
+  summary: Reliability analysis estimates the probability of failure under uncertain inputs and inherently variable responses. Surrogate-assisted importance sampling focuses computational effort on outcomes that contribute most to the failure estimate.
+- id: uncertainty-quantification
+  title: Uncertainty quantification
+  question: How do input variability and limited simulation evidence affect a prediction?
+  summary: Uncertainty quantification characterizes and propagates variability through computational models. Distinguishing variability in the underlying response from uncertainty about the fitted model helps interpret risk estimates and prioritize new simulations.

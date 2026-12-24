@@ -1,0 +1,71 @@
+{% unless site.academic_indexing %}
+  <meta name="robots" content="noindex, nofollow">
+{% endunless %}
+{% if page.collection == 'papers' %}
+  <meta name="citation_title" content="{{ page.title | escape }}">
+  {% for author in page.authors %}
+    <meta name="citation_author" content="{{ author | escape }}">
+  {% endfor %}
+  <meta name="citation_publication_date" content="{{ page.published_on | replace: '-', '/' }}">
+  <meta name="citation_journal_title" content="{{ page.journal | escape }}">
+  <meta name="citation_volume" content="{{ page.volume }}">
+  <meta name="citation_doi" content="{{ page.doi | escape }}">
+  {% if page.issue %}
+    <meta name="citation_issue" content="{{ page.issue }}">
+  {% endif %}
+  {% if page.first_page %}
+    <meta name="citation_firstpage" content="{{ page.first_page }}">
+    <meta name="citation_lastpage" content="{{ page.last_page }}">
+  {% endif %}
+  {% if page.pdf %}
+    <meta name="citation_pdf_url" content="{{ page.pdf | absolute_url }}">
+  {% endif %}
+  {% assign topic_names = '' | split: ',' %}
+  {% for topic in site.data.research %}
+    {% if page.topics contains topic.id %}
+      {% assign topic_names = topic_names | push: topic.title %}
+    {% endif %}
+  {% endfor %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "@id": {{ page.url | absolute_url | append: '#article' | jsonify }},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "datePublished": {{ page.published_on | jsonify }},
+      "inLanguage": "en",
+      "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.doi | jsonify }} },
+      "sameAs": {{ page.doi | prepend: 'https://doi.org/' | jsonify }},
+      "author": [
+        {% for author in page.authors %}
+          { "@type": "Person", "name": {{ author | jsonify }}{% if author == 'Han Peng' %}, "@id": {{ '/' | absolute_url | append: '#han-peng' | jsonify }}{% endif %} }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
+      "isPartOf": { "@type": "Periodical", "name": {{ page.journal | jsonify }} },
+      "keywords": {{ topic_names | jsonify }}
+    }
+  </script>
+{% elsif page.url == '/' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": {{ '/' | absolute_url | append: '#han-peng' | jsonify }},
+        "name": "Han Peng",
+        "url": {{ '/' | absolute_url | jsonify }},
+        "description": {{ site.description | jsonify }},
+        "affiliation": {
+          "@type": "Organization",
+          "name": "The Hong Kong University of Science and Technology",
+          "url": "https://hkust.edu.hk/"
+        },
+        "knowsAbout": {{ site.data.research | map: 'title' | jsonify }}
+      }
+    }
+  </script>
+{% endif %}
