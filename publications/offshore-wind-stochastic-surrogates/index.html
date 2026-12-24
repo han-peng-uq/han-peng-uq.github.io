@@ -1,0 +1,137 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability | Han Peng </title> <meta name="author" content="Han Peng"> <meta name="description" content="Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability."> <meta property="og:site_name" content="Han Peng"> <meta property="og:type" content="website"> <meta property="og:title" content="Han Peng | Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability"> <meta property="og:url" content="https://han-peng-uq.github.io/publications/offshore-wind-stochastic-surrogates/"> <meta property="og:description" content="Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability."> <meta property="og:image" content="https://han-peng-uq.github.io/assets/img/han-peng-social.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability"> <meta name="twitter:description" content="Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability."> <meta name="twitter:image" content="https://han-peng-uq.github.io/assets/img/han-peng-social.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/hp-icon.png?v=7fcf4fca44a0fc855c23b333415ac0b9"> <link rel="apple-touch-icon" href="/assets/img/hp-icon.png?v=7fcf4fca44a0fc855c23b333415ac0b9"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://han-peng-uq.github.io/publications/offshore-wind-stochastic-surrogates/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> <meta name="citation_title" content="Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability"> <meta name="citation_author" content="Xi Zhong"> <meta name="citation_author" content="Han Peng"> <meta name="citation_author" content="Dongqin Zhang"> <meta name="citation_author" content="Xujia Zhu"> <meta name="citation_author" content="Carmine Galasso"> <meta name="citation_author" content="Jize Zhang"> <meta name="citation_publication_date" content="2027/03"> <meta name="citation_journal_title" content="Structural Safety"> <meta name="citation_volume" content="125"> <meta name="citation_doi" content="10.1016/j.strusafe.2026.102785"> <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "@id": "https://han-peng-uq.github.io/publications/offshore-wind-stochastic-surrogates/#article",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://han-peng-uq.github.io/publications/offshore-wind-stochastic-surrogates/" },
+      "name": "Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability",
+      "description": "Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability.",
+      "datePublished": "2027-03",
+      "inLanguage": "en",
+      "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.strusafe.2026.102785" },
+      "sameAs": "https://doi.org/10.1016/j.strusafe.2026.102785",
+      "author": [
+        
+          { "@type": "Person", "name": "Xi Zhong" },
+        
+          { "@type": "Person", "name": "Han Peng", "@id": "https://han-peng-uq.github.io/#han-peng" },
+        
+          { "@type": "Person", "name": "Dongqin Zhang" },
+        
+          { "@type": "Person", "name": "Xujia Zhu" },
+        
+          { "@type": "Person", "name": "Carmine Galasso" },
+        
+          { "@type": "Person", "name": "Jize Zhang" }
+        
+      ],
+      "isPartOf": { "@type": "Periodical", "name": "Structural Safety" },
+      "keywords": ["Stochastic surrogate modeling","Reliability analysis","Uncertainty quantification"]
+    }
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Han</span> Peng </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/publications/">publications <span class="sr-only">(current)</span> </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability</h1> <p class="post-description">Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability.</p> </header> <article> <p>Xi Zhong, Han Peng, Dongqin Zhang, Xujia Zhu, Carmine Galasso, Jize Zhang</p> <h2 id="paper-summary">Paper summary</h2> <p>Offshore wind turbine simulations exhibit intrinsic seed-to-seed variability under stochastic wind-wave inflows. This study systematically compares deterministic and stochastic surrogate models for reliability analysis, showing that capturing conditional response distributions is critical for extreme-load limit states, with mixture density networks achieving the highest distributional fidelity.</p> <h2 id="cite">Citation</h2> <p> Xi Zhong, Han Peng, Dongqin Zhang, Xujia Zhu, Carmine Galasso, Jize Zhang (2027). Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability. <cite>Structural Safety</cite>, 125, 102785. <a href="https://doi.org/10.1016/j.strusafe.2026.102785" rel="external nofollow noopener" target="_blank">https://doi.org/10.1016/j.strusafe.2026.102785</a> </p> <details> <summary>BibTeX</summary> <pre><code>@article{zhong2027deterministic, title = {Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of seed-to-seed variability}, author = {Xi Zhong and Han Peng and Dongqin Zhang and Xujia Zhu and Carmine Galasso and Jize Zhang}, journal = {Structural Safety}, year = {2027}, volume = {125},
+eid = {102785},
+doi = {10.1016/j.strusafe.2026.102785} }</code></pre> </details> <h2 id="topics">Research topics</h2> <ul> <li> <a href="/research/#stochastic-surrogate-modeling">Stochastic surrogate modeling</a> </li> <li> <a href="/research/#reliability-analysis">Reliability analysis</a> </li> <li> <a href="/research/#uncertainty-quantification">Uncertainty quantification</a> </li> </ul> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Han Peng. Built with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Stochastic surrogate modeling, active learning, reliability analysis, and uncertainty quantification for engineering simulations.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "Selected peer-reviewed publications by Han Peng.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "papers-bayesian-probability-density-evolution-method-for-reliability-analysis-with-stepwise-uncertainty-reduction",
+          title: 'Bayesian probability density evolution method for reliability analysis with stepwise uncertainty reduction',
+          description: "Combines Bayesian probability density evolution with stepwise uncertainty reduction for efficient active learning in structural reliability analysis.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/bayesian-pdem-reliability/";
+            },},{id: "papers-efficient-importance-sampling-for-stochastic-simulators-using-adaptive-mixture-density-networks",
+          title: 'Efficient importance sampling for stochastic simulators using adaptive mixture density networks',
+          description: "Adaptive mixture density networks guide stochastic importance sampling for reliability analysis when failure probabilities vary with simulator input.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/importance-sampling-mdn/";
+            },},{id: "papers-deterministic-versus-stochastic-surrogates-for-offshore-wind-turbine-reliability-analysis-the-role-of-seed-to-seed-variability",
+          title: 'Deterministic versus stochastic surrogates for offshore wind turbine reliability analysis: The role of...',
+          description: "Compares deterministic and stochastic surrogate paradigms for offshore wind turbine extreme-load and fatigue reliability analysis under seed-to-seed variability.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/offshore-wind-stochastic-surrogates/";
+            },},{id: "papers-parallel-multifidelity-design-of-experiment-strategy-considering-low-fidelity-simulation-feasibility",
+          title: 'Parallel Multifidelity Design of Experiment Strategy Considering Low-Fidelity Simulation Feasibility',
+          description: "A sequential design method selects batches of multifidelity simulations while accounting for whether a low-fidelity run is feasible.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/parallel-multifidelity-design/";
+            },},{id: "papers-accelerating-seismic-response-distribution-estimation-with-scalable-mixture-density-network-stochastic-surrogate-models",
+          title: 'Accelerating Seismic Response Distribution Estimation With Scalable Mixture Density Network Stochastic Surrogate Models...',
+          description: "Mixture density networks estimate distributions of seismic structural responses from non-replicated simulations and high-dimensional ground-motion inputs.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/seismic-response-mdn/";
+            },},{id: "papers-efficient-scalable-emulation-of-stochastic-simulators-a-mixture-density-network-based-surrogate-modeling-framework",
+          title: 'Efficient, scalable emulation of stochastic simulators: A mixture density network based surrogate modeling...',
+          description: "A mixture density network learns input-dependent response distributions for stochastic simulators without requiring repeated runs at identical inputs.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/stochastic-emulation-mdn/";
+            },},{id: "papers-surrogate-modeling-of-stochastic-simulators-a-review-of-methods-and-applications",
+          title: 'Surrogate Modeling of Stochastic Simulators: A Review of Methods and Applications',
+          description: "A cross-family review of surrogate modeling methods for stochastic simulators, covering distributional flexibility, simulation design, uncertainty quantification, and engineering applications.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/stochastic-simulators-review/";
+            },},{id: "papers-physics-informed-sensor-placement-for-street-canyon-wind-field-reconstruction",
+          title: 'Physics-informed sensor placement for street canyon wind field reconstruction',
+          description: "Physics-informed optimal sensor placement framework for reconstructing urban street canyon wind fields from sparse measurements.",
+          section: "Papers",handler: () => {
+              window.location.href = "/publications/street-canyon-sensor-placement/";
+            },},{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer src="/assets/al_email_protect/js/email-protect.js"></script> </body> </html>
