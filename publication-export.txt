@@ -1,9 +1,0 @@
----
-layout: null
-permalink: /publications.bib
-sitemap: false
----
-{% assign papers = site.papers | sort: 'published_on' | reverse %}
-{% for paper in papers %}
-{% include paper-bibtex.liquid paper=paper %}
-{% endfor %}
