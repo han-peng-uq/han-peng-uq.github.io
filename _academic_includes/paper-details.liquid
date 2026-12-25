@@ -1,3 +1,10 @@
+{% if page.abstract %}
+<details>
+  <summary>Full abstract</summary>
+  <p>{{ page.abstract }}</p>
+</details>
+{% endif %}
+
 <h2 id="cite">Citation</h2>
 <p>
   {{ page.authors | join: ', ' }} ({{ page.year }}). {{ page.title }}. <cite>{{ page.journal }}</cite>

@@ -12,6 +12,8 @@ doi: 10.1016/j.strusafe.2026.102709
 bibkey: peng2026importance
 featured: true
 topics: [stochastic-surrogate-modeling, reliability-analysis]
+abstract: >-
+  Standard reliability analysis methods typically assume deterministic computational models, where the limit-state function evaluates to a fixed value for any given input. Yet many engineering systems involve stochastic simulators, where repeated evaluations at the same input yield a distribution of outputs, ranging from wind turbine simulation to earthquake engineering applications. This paper presents an efficient framework for reliability analysis of stochastic simulators based on stochastic importance sampling (SIS) that addresses the fundamental challenge of constructing an effective proposal distribution without knowledge of the system’s conditional failure probability. We develop an adaptive surrogate-based importance sampling approach centered on mixture density networks (MDNs), which model conditional output distributions through parametric mixture densities. The framework incorporates three key innovations: training MDNs using the continuous ranked probability score to optimize conditional failure probability estimation; employing ensemble aggregation of MDNs trained on diverse data subsets to enhance robustness; and embedding the surrogate within an iterative scheme that progressively refines the proposal distribution. We validate the framework on benchmark problems and structural reliability analyses under stochastic seismic loading, where the proposed MDN-SIS method achieves significantly improved accuracy and computational efficiency compared to existing SIS approaches.
 ---
 
 {{ page.authors | join: ", " }}

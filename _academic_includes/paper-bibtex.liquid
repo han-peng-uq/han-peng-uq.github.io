@@ -13,7 +13,8 @@
   archivePrefix = {arXiv},
   url = {https://arxiv.org/abs/{{ p.arxiv }}}{% endif %}{% if include.for_scholar %},
   website = { {{- p.url | relative_url -}} },
-  bibtex_show = {true}{% if p.arxiv %},
+  bibtex_show = {true}{% assign abs_text = p.abstract | default: p.description %}{% if abs_text %},
+  abstract = { {{- abs_text | strip | strip_newlines -}} }{% endif %}{% if p.arxiv %},
   arxiv = { {{- p.arxiv -}} }{% endif %}{% if p.code %},
   code = { {{- p.code -}} }{% endif %}{% if p.featured %},
   selected = {true}{% endif %}{% endif %}
