@@ -6,6 +6,9 @@ authors: [Wenjun Jiang, Daniel Ziyue Peng, Bo Liu, Han Peng]
 journal: Sustainable Cities and Society
 year: 2026
 published_on: "2026-07"
+volume: 148
+article_number: 107561
+doi: 10.1016/j.scs.2026.107561
 bibkey: jiang2026sensor
 featured: false
 topics: [active-learning, uncertainty-quantification]

@@ -8,6 +8,7 @@ year: 2025
 published_on: "2025-06"
 volume: 11
 issue: 2
+article_number: "04025012"
 doi: 10.1061/AJRUA6.RUENG-1497
 bibkey: ding2025multifidelity
 featured: false
