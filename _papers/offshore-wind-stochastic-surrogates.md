@@ -20,6 +20,6 @@ abstract: >-
 
 ## Paper summary
 
-Offshore wind turbine simulations exhibit intrinsic seed-to-seed variability under stochastic wind-wave inflows. This study systematically compares deterministic and stochastic surrogate models for reliability analysis, showing that capturing conditional response distributions is critical for extreme-load limit states, with mixture density networks achieving the highest distributional fidelity.
+Offshore wind turbine simulations exhibit intrinsic seed-to-seed variability under stochastic turbulent inflows. This study benchmarks four deterministic and four stochastic surrogate architectures for ultimate and fatigue limit-state reliability analysis, showing that capturing conditional response distributions is critical for extreme-load limit states, with mixture density networks achieving the highest distributional fidelity.
 
 {% include paper-details.liquid %}

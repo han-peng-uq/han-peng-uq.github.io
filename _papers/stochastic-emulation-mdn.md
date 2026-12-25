@@ -20,6 +20,6 @@ abstract: >-
 
 ## Paper summary
 
-This paper uses a neural network to predict the parameters of a Gaussian mixture for each simulator input. The resulting surrogate estimates an entire conditional distribution and can be trained without repeated runs at each training input. The study evaluates how regularization and hyperparameter selection affect performance on numerical and engineering examples.
+This paper uses a neural network to predict the parameters of a Gaussian mixture for each simulator input. The resulting surrogate estimates an entire conditional distribution and can be trained without repeated runs at each training input. The framework incorporates hard parameter sharing, variance regularization, and Bayesian optimization for hyperparameter selection, demonstrating strong accuracy and data efficiency on numerical and engineering examples.
 
 {% include paper-details.liquid %}

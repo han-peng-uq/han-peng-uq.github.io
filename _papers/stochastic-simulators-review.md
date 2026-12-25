@@ -21,6 +21,6 @@ resources:
 
 ## Paper summary
 
-This review synthesizes surrogate modeling methods for stochastic simulators—from stochastic Kriging and distributional regression to stochastic polynomial chaos expansions and deep generative models. It compares methods across response modeling, data requirements, fitting criteria, and decision-relevant accuracy, and outlines a practical selection workflow for engineering applications.
+This review synthesizes surrogate modeling methods for stochastic simulators—from parametric distribution models and sparse polynomial approximations to flexible deep and generative emulators. It compares methods across response modeling, data requirements, fitting criteria, and decision-relevant accuracy, and outlines a practical selection workflow for engineering applications.
 
 {% include paper-details.liquid %}
