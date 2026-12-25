@@ -4,9 +4,6 @@
 - date: "Dec 2026"
   text: >-
     Presented <em>Look-ahead active learning with heteroscedastic Gaussian processes for infrastructure reliability assessment under complex stochastic excitations</em> at the 2nd Conference on Marine Civil Engineering Materials and Infrastructure (Haikou, China).
-- date: "Jul 2026"
-  text: >-
-    Two papers published: <a href="/publications/importance-sampling-mdn/">adaptive MDN importance sampling</a> in <em>Structural Safety</em> and <a href="/publications/street-canyon-sensor-placement/">physics-informed sensor placement</a> in <em>Sustainable Cities and Society</em>.
 - date: "Mar 2026"
   text: >-
     Presented <em>Efficient reliability analysis of stochastic simulators via active learning of heteroscedastic GP</em> in Minisymposium MS87 (<em>Surrogates for Uncertainty Quantification with Stochastic Simulators</em>) at <strong>SIAM UQ26</strong> (Minneapolis, MN, USA).
