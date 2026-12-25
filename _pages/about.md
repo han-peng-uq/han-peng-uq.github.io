@@ -1,6 +1,7 @@
 ---
 layout: about
 title: About
+seo_title: "Han Peng (HKUST) | Stochastic Surrogate Modeling & UQ"
 permalink: /
 selected_papers: true
 social: true

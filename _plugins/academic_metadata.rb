@@ -1,8 +1,16 @@
 # frozen_string_literal: true
 
+require "cgi"
+
 # Keep academic metadata independent of the al-folio layout and styles.
 Jekyll::Hooks.register [:pages, :documents], :post_render do |entry|
   next unless entry.output&.include?("</head>")
+
+  seo_title = entry.data["seo_title"]
+  if seo_title && !seo_title.to_s.strip.empty?
+    escaped_title = CGI.escapeHTML(seo_title.to_s.strip)
+    entry.output = entry.output.sub(%r{<title>.*?</title>}m) { "<title>#{escaped_title}</title>" }
+  end
 
   site = entry.site
   path = site.in_source_dir(site.config.fetch("includes_dir"), "academic-metadata.liquid")
