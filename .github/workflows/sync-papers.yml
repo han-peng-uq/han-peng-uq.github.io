@@ -1,0 +1,33 @@
+name: Sync papers from ORCID
+
+on:
+  schedule:
+    # Every Monday at 02:00 UTC (10:00 HKT)
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Sync new papers from ORCID
+        env:
+          ORCID_ID: "0009-0002-9941-4969"
+        run: python3 bin/sync_orcid_papers.py
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "feat: Add new publications synced from ORCID"
+          branch: chore/sync-orcid-papers
+          title: "Sync new publications from ORCID"
+          body: |
+            Automated sync detected new publications on ORCID (`0009-0002-9941-4969`) and generated `_papers/*.md` drafts with metadata, full abstracts, inferred topics, and initial summaries.
+
+            - Ready to merge as-is, or optionally tweak `featured`, `topics`, `code`, or `## Paper summary` before merging.
+          delete-branch: true
